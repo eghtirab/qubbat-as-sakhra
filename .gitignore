@@ -1,0 +1,8 @@
+node_modules/
+.venv/
+__pycache__/
+src/preview.html
+src/begin.jpg
+src/walked.jpg
+src/windows.jpg
+src/view*.jpg

@@ -1,0 +1,16 @@
+{
+  "dependencies": {
+    "@sparticuz/chromium": "^131.0.1",
+    "esbuild": "^0.28.2",
+    "gltf-validator": "^2.0.0-dev.3.10",
+    "three": "^0.180.0"
+  },
+  "name": "qubba-v4",
+  "private": true,
+  "scripts": {
+    "build": "bash build.sh",
+    "test": "cd src && node validate.cjs && python3 verify.py && node testwalk.mjs && node radial.mjs",
+    "touch": "cd src && python3 touch.py",
+    "previews": "cd src && python3 qc && python3 proof.py q 0 3 5 9"
+  }
+}

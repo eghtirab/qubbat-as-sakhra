@@ -1,0 +1,1 @@
+require('gltf-validator').validateBytes(new Uint8Array(require('fs').readFileSync('../Qubba-V4.glb')),{maxIssues:200,ignoredIssues:["UNUSED_OBJECT"]}).then(r=>{console.log(r.issues.numErrors,"errors",r.info?.totalTriangleCount,"triangles");if(r.issues.numErrors)process.exitCode=1})

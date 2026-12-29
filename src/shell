@@ -1,0 +1,21 @@
+<!doctype html><html dir="rtl" lang="ar"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1,user-scalable=no"><title>قبّة الصخرة | القدس</title>
+<style>
+*{box-sizing:border-box;touch-action:none;user-select:none}
+body{min-height:100vh;margin:0;background:linear-gradient(#95b6c9,#fdf2db 65%,#dfccae);font:16px Tahoma,Arial;color:white;overflow:hidden}
+canvas{position:absolute;inset:0}
+header,nav,#stick{position:fixed;background:#122d30e8;border:1px solid #fff4;border-radius:23px;backdrop-filter:blur(12px)}
+header{top:16px;right:15px;padding:10px 18px;font-size:19px}small{font-size:13px;color:#eacc92;margin-right:13px}
+nav{bottom:16px;display:flex;right:50%;transform:translateX(50%);padding:5px;max-width:97vw;flex-wrap:wrap;width:max-content;justify-content:center}
+button{font:inherit;border:none;border-radius:18px;color:#fff;background:none;padding:9px 14px;cursor:pointer}
+.on{background:#f4d8a1;color:#162f33}#stick{left:19px;bottom:128px;width:96px;height:96px;border-radius:50%;background:#142c3066;display:none}
+i{width:38px;height:38px;position:absolute;top:28px;left:28px;border-radius:50%;background:#ffdfaaea}
+@media(max-width:620px){button{padding:8px 10px;font-size:14px}}
+#tour{position:fixed;left:14px;top:17px;background:#112e30ec;color:#f3dcac;border:1px solid #ebd39870}nav{max-width:min(97vw,1020px)}
+@media(max-width:600px){nav{display:grid;grid-template-columns:repeat(5,1fr);width:97vw}button{font-size:13px;padding:9px 3px;white-space:nowrap}#tour{padding:9px 15px}header{font-size:16px}}
+#zoom{position:fixed;right:14px;bottom:130px;display:grid;background:#112e30df;border:1px solid #ffffff55;border-radius:24px;direction:ltr}
+#zoom button{padding:0;width:46px;height:43px;color:#f4d8a1;font-size:25px}
+#zoom #scale{height:28px;color:white;font:13px Arial}
+#zoom button:active{background:#ffffff36}
+#stick{touch-action:none}#stick i{pointer-events:none}
+@media(max-height:520px){#stick,#zoom{bottom:88px}nav{bottom:5px}button{font-size:12px;padding:6px 9px}}
+</style><div id="zoom"><button id="plus" aria-label="تقريب">+</button><button id="scale" aria-label="إعادة ضبط التكبير">1×</button><button id="minus" aria-label="إبعاد">−</button></div><button id="tour">▶ جولة</button><header>قبّة الصخرة <small>جارٍ التحميل…</small></header><nav></nav><div id=stick><i></i></div><script>
